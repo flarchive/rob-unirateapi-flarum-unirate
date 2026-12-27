@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: php --version
+      - name: Lint
+        run: for f in extend.php src/*.php src/Formatter/*.php tests/*.php; do php -l "$f"; done
+      - name: Unit tests (mock HTTP, no dependencies)
+        run: php tests/unit.php
+      - name: s9e TextFormatter integration (test-only dependency, outside the package)
+        run: |
+          mkdir -p "$RUNNER_TEMP/s9e" && cd "$RUNNER_TEMP/s9e"
+          composer require --no-interaction --no-plugins --no-scripts 's9e/text-formatter:^2.13'
+          composer audit
+          cd "$GITHUB_WORKSPACE"
+          php tests/integration.php "$RUNNER_TEMP/s9e/vendor/autoload.php"

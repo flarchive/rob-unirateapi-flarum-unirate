@@ -1,0 +1,42 @@
+{
+    "name": "unirate/flarum-currency",
+    "type": "flarum-extension",
+    "description": "Currency conversion BBCode for Flarum: [currency=EUR]100 USD[/currency] shows the amount with a live conversion, using cached exchange rates from UniRate API.",
+    "license": "MIT",
+    "homepage": "https://unirateapi.com",
+    "keywords": ["flarum", "currency", "exchange-rates", "bbcode", "conversion", "forex", "unirate"],
+    "authors": [
+        {
+            "name": "UniRate API",
+            "email": "rob@unirateapi.com",
+            "homepage": "https://unirateapi.com"
+        }
+    ],
+    "support": {
+        "docs": "https://unirateapi.com",
+        "issues": "https://github.com/rob-unirateapi/flarum-unirate/issues",
+        "source": "https://github.com/rob-unirateapi/flarum-unirate"
+    },
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "flarum/core": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "UniRate\\FlarumCurrency\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "UniRate Currency Converter",
+            "category": "formatting",
+            "icon": {
+                "name": "fas fa-exchange-alt",
+                "backgroundColor": "#1E40AF",
+                "color": "#FFFFFF"
+            }
+        }
+    }
+}

@@ -1,0 +1,7 @@
+unirate-currency:
+  admin:
+    settings:
+      api_key_label: UniRate API key
+      api_key_help: "Free key from https://unirateapi.com. Without a key, [currency] tags show the amount as written."
+      cache_minutes_label: Cache rates for (minutes)
+      cache_minutes_help: "One API call per base currency per period. Default 60."

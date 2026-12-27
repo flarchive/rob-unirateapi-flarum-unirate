@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of unirate/flarum-currency.** Not for installation: use [Packagist](https://packagist.org/packages/unirate/flarum-currency) or the [upstream repository](https://github.com/rob-unirateapi/flarum-unirate).
 
-**0** versions archived · Latest: [`v0.1.0`](https://github.com/flarchive/rob-unirateapi-flarum-unirate/tree/archive/v0.1.0) · License: `MIT` · Flarum: `^2.0`
+**1** versions archived · Latest: [`v0.1.0`](https://github.com/flarchive/rob-unirateapi-flarum-unirate/tree/archive/v0.1.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2026-12-27 | `^2.0` | [Browse](https://github.com/flarchive/rob-unirateapi-flarum-unirate/tree/archive/v0.1.0) |
 
 Catalog entry: [packages/rob-unirateapi-flarum-unirate.json](https://github.com/flarchive/archive-index/blob/main/packages/rob-unirateapi-flarum-unirate.json)
 
